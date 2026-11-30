@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <!-- High Fidelity Vector Logo of PT ANEKA MITRA SEJAHTERA -->
+  <defs>
+    <!-- Solid Intense Royal Blue (as in official brand identity) -->
+    <linearGradient id="amsRoyalBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#001489" />
+      <stop offset="50%" stopColor="#00179B" />
+      <stop offset="100%" stopColor="#001180" />
+    </linearGradient>
+    
+    <!-- Smooth Metallic Silver Accent -->
+    <linearGradient id="amsSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#989DA6" />
+      <stop offset="50%" stopColor="#B2B7BF" />
+      <stop offset="100%" stopColor="#878D96" />
+    </linearGradient>
+
+    <filter id="crispShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.12" flood-color="#001489" />
+    </filter>
+  </defs>
+
+  <g transform="translate(0, -10)">
+    <!-- 1. TOP-RIGHT CRESCENT SWOOSH (Royal Blue) -->
+    <path
+      d="M 305 135
+         C 340 185 410 245 435 340
+         C 445 378 435 418 405 448
+         C 410 435 430 380 415 325
+         C 395 250 340 180 305 135 Z"
+      fill="url(#amsRoyalBlue)"
+    />
+
+    <!-- 2. BOTTOM-LEFT CRESCENT SWOOSH (Silver Gray) -->
+    <path
+      d="M 215 275
+         C 180 295 165 330 168 375
+         C 172 415 200 455 255 480
+         C 285 492 315 495 330 492
+         C 305 488 260 475 230 450
+         C 195 420 185 375 195 330
+         C 200 305 210 288 215 275 Z"
+      fill="url(#amsSilver)"
+    />
+
+    <!-- 3. MAIN EMBLEM: DYNAMIC 'A' / 'M' MONOGRAM (Deep Royal Blue) -->
+    <path
+      d="M 295 195
+         C 308 195 318 208 330 228
+         L 405 355
+         C 422 385 435 425 408 472
+         C 390 502 352 542 265 570
+         C 290 545 325 515 348 482
+         C 365 455 358 435 345 420
+         L 315 470
+         L 282 418
+         L 282 485
+         L 235 485
+         L 235 410
+         C 215 375 195 330 195 330
+         L 295 195 Z"
+      fill="url(#amsRoyalBlue)"
+      display="none"
+    />
+
+    <!-- ACCURATE INTEGRATED EMBLEM PATH -->
+    <!-- Left Stem, Apex, Right Wing, Inner Cutout, and Sharp Tail -->
+    <path
+      fill-rule="evenodd"
+      clip-rule="evenodd"
+      d="M 292 195
+         C 305 195 316 208 328 228
+         L 400 355
+         C 418 388 428 430 398 475
+         C 378 505 338 545 264 570
+         C 295 540 338 505 358 468
+         C 372 442 360 422 342 405
+         L 318 448
+         L 282 390
+         L 282 458
+         L 235 458
+         L 235 372
+         L 194 330
+         L 292 195 Z
+         M 290 262
+         L 242 332
+         L 338 332
+         L 312 288
+         C 305 275 298 262 290 262 Z"
+      fill="url(#amsRoyalBlue)"
+      display="none"
+    />
+
+    <!-- EXACT VECTOR REPRESENTATION FROM OFFICIAL GRAPHIC -->
+    <!-- Solid Main Monogram -->
+    <path
+      d="M 290 194
+         C 302 194 314 205 328 226
+         L 398 348
+         C 422 388 430 435 398 478
+         C 375 510 330 550 262 572
+         C 288 545 326 512 348 475
+         C 362 450 355 430 340 415
+         L 314 460
+         L 278 395
+         L 278 465
+         L 232 465
+         L 232 375
+         L 195 330
+         L 290 194 Z"
+      fill="#001489"
+    />
+
+    <!-- Cutout for A's Triangular Window -->
+    <path
+      d="M 290 258
+         L 245 328
+         L 338 328
+         L 314 285
+         Z"
+      fill="#FFFFFF"
+    />
+
+    <!-- Cutout for M's Dynamic Center Notch -->
+    <path
+      d="M 278 395
+         L 314 460
+         L 340 415
+         C 330 405 315 385 305 365
+         L 278 395 Z"
+      fill="#FFFFFF"
+    />
+  </g>
+
+  <!-- Typography: Clean Bold Brand Name with Tracking -->
+  <text
+    x="300"
+    y="545"
+    text-anchor="middle"
+    font-family="'Montserrat', 'Inter', system-ui, -apple-system, sans-serif"
+    font-weight="900"
+    font-size="22"
+    letter-spacing="4"
+    fill="#1E293B"
+  >
+    ANEKA MITRA SEJAHTERA
+  </text>
+</svg>

@@ -1,0 +1,26 @@
+# Apache Configuration for Laragon
+# PT Aneka Mitra Sejahtera - Sistem Rantai Distribusi & Dokumen Terpadu
+
+# IMPORTANT: Force index.php first! index.html is for Vite dev server only.
+DirectoryIndex index.php index.html
+
+Options -MultiViews
+RewriteEngine On
+
+# Allow CORS from all local development ports
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET, POST, PUT, DELETE, OPTIONS"
+    Header set Access-Control-Allow-Headers "Content-Type, Authorization, X-Requested-With"
+</IfModule>
+
+# If requesting /api, let it pass through to the PHP files
+RewriteRule ^api/ - [L]
+
+# If the requested file or directory exists, serve it directly (includes dist/assets/*)
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# For everything else, route through index.php (SPA fallback)
+RewriteRule ^ index.php [L]
